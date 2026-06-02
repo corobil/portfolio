@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colin Robillard — Portfolio BTS SIO SLAM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav id="navbar">
+  <a class="nav-logo" href="#hero">CR</a>
+  <ul class="nav-links">
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#projects">Projets</a></li>
+    <li><a href="#stages">Stages</a></li>
+    <li><a href="#certif">Certifications</a></li>
+    <li><a href="#veille">Veille</a></li>
+    <li><a href="#synthese">Tableau E5/E6</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mob-link">À propos</a>
+  <a href="#skills" class="mob-link">Compétences</a>
+  <a href="#projects" class="mob-link">Projets</a>
+  <a href="#stages" class="mob-link">Stages</a>
+  <a href="#certif" class="mob-link">Certifications</a>
+  <a href="#veille" class="mob-link">Veille</a>
+  <a href="#synthese" class="mob-link">Tableau E5/E6</a>
+  <a href="#contact" class="mob-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow"><span class="eyebrow-dot"></span>BTS SIO — Option SLAM · 2ème année</p>
+    <h1 class="hero-name">Colin<br/><span class="hero-name-accent">Robillard</span></h1>
+    <p class="hero-desc">Étudiant en développement logiciel, passionné par la conception d'applications web et mobiles.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary">Me contacter →</a>
+      <a href="cv.pdf" download="CV_Colin_Robillard.pdf" class="btn btn-outline">Télécharger mon CV ↓</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span></span><div class="scroll-line"></div></div>
+</section>
+
+<!-- À PROPOS -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-label">Qui suis-je</p>
+    <h2 class="section-title">À propos de moi</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Je m'appelle <strong>Colin Robillard</strong>, étudiant en 2ème année de BTS SIO option SLAM à StJoSup, au Havre.</p>
+        <p>Passionné par le développement web et d'applications, je maîtrise plusieurs langages et compétences acquises au fil de mes cours, projets personnels et expériences en stage.</p>
+        <p>Mon objectif est de poursuivre mes études en bachelor, éventuellement en alternance, afin d'approfondir mes compétences en développement back-end, front-end et en architecture logicielle.</p>
+      </div>
+      <div class="about-info">
+        <div class="info-section-title">Formation actuelle</div>
+        <div class="info-row"><span class="info-label">Diplôme</span><span class="info-val">BTS SIO SLAM — 2ème année</span></div>
+        <div class="info-row"><span class="info-label">Établissement</span><span class="info-val">StJoSup — Le Havre</span></div>
+        <div class="info-row"><span class="info-label">Localisation</span><span class="info-val">Le Havre, Normandie</span></div>
+
+        <div class="info-section-title" style="margin-top:1.1rem;">Parcours scolaire</div>
+        <div class="info-row">
+          <span class="info-label">Lycée</span>
+          <span class="info-val">
+            Bac Général<br/>
+            <span class="info-sub">Lycée Jean Prévost — Montivilliers<br/>Options : SES, Maths, Anglais · 2024</span>
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Collège</span>
+          <span class="info-val">
+            Brevet<br/>
+            <span class="info-sub">Collège L'Oiseau Blanc — Criquetot L'Esneval<br/> 2021</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <p class="section-label">Savoir-faire</p>
+    <h2 class="section-title">Compétences techniques</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-card-header"><span class="skill-icon">{ }</span><div class="skill-card-title">Langages</div></div>
+        <div class="tags"><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">C#</span><span class="tag">Java</span><span class="tag">Kotlin</span></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header"><span class="skill-icon">⚡</span><div class="skill-card-title">Dev Web & Frameworks</div></div>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">API Rest</span></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header"><span class="skill-icon">🗄</span><div class="skill-card-title">Bases de données</div></div>
+        <div class="tags"><span class="tag">MySQL</span><span class="tag">PHPMyadmin</span><span class="tag">MCD / MDL</span></div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-header"><span class="skill-icon">🔧</span><div class="skill-card-title">Outils & méthodes</div></div>
+        <div class="tags"><span class="tag">Git / GitHub</span><span class="tag">VS Code</span><span class="tag">VMWare</span><span class="tag">Visual Studio 2022</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-label">Réalisations</p>
+    <h2 class="section-title">Projets réalisés</h2>
+    <div class="projects-list">
+      <div class="project-card">
+        <div class="project-num">01</div>
+        <div class="project-body">
+          <div class="project-title">Bibliothèque Numérique</div>
+          <div class="project-desc">Application bureau permettant de gérer sa bibliothèque à travers notre ordinateur. Développé en Windows Forms, le projet se divise en 3 pages : une page de connexion à une base de données, une autre permettant de modifier ces informations, et une dernière page d'accueil permettant de manipuler ses objets livres.</div>
+          <div class="tags"><span class="tag">Windows Forms</span><span class="tag">C#</span><span class="tag">Appli de bureau</span></div>
+        </div>
+        <div class="project-img-wrap">
+          <img src="projet1.png" alt="Capture projet 1" onerror="this.parentElement.innerHTML='<div class=\'project-img-placeholder\'><span>🖼️</span><span>projet1.png</span></div>'" />
+        </div>
+        <div class="project-year"></div>
+      </div>
+      <div class="project-card">
+        <div class="project-num">02</div>
+        <div class="project-body">
+          <div class="project-title">Applications Web de Gestion de véhicules</div>
+          <div class="project-desc">Formulaire web de gestion de véhicules des services de la ville de Bolbec. Cette application a été développée lors du second stage, effectué à la fin de l'année 2025. Cette application permet à un utilisateur connu de renseigner un état général d'un véhicule. </div>
+          <div class="tags"><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span></div>
+        </div>
+        <div class="project-img-wrap">
+          <img src="projet2.png" alt="Capture projet 2" onerror="this.parentElement.innerHTML='<div class=\'project-img-placeholder\'><span>🖼️</span><span>projet2.png</span></div>'" />
+        </div>
+        <div class="project-year"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAGES -->
+<section id="stages" class="section section-alt">
+  <div class="container">
+    <p class="section-label">Expériences professionnelles</p>
+    <h2 class="section-title">Stages</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">5 Janvier – 13 Février 2026 · 6 semaines</div>
+          <div class="timeline-company">Caux Seine Agglo</div>
+          <div class="timeline-role">Développeur stagiaire — Lillebonne</div>
+          <div class="timeline-desc">Durant ce second stage dans le cadre de mon BTS, j'ai pu développer plusieurs applications web pour les services de la ville de Bolbec. J'ai pu évolué durant 6 semaines dans un environnement de travail professionnel, et ai pu développer mes compétences, notamment en terme de développement et sécurité Web.</div>
+          <a href="attestation-stage-2026.pdf" target="_blank" class="timeline-dl">📄 Attestation de stage</a>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-period">12 Mai – 13 Juin 2025 · 5 semaines</div>
+          <div class="timeline-company">Amicale Laïque Montivilliers</div>
+          <div class="timeline-role">Développeur web stagiaire — Montivilliers</div>
+          <div class="timeline-desc">Lors de ce premier stage, j'ai pu découvrir le fonctionnement d'une structure sportive en plein développement. En travaillant sur le site internet du club, j'ai acquis une méthode de travail et de nouvelles compétences en terme de développement web.</div>
+          <a href="attestation-stage-2025.pdf" target="_blank" class="timeline-dl">📄 Attestation de stage</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certif" class="section">
+  <div class="container">
+    <p class="section-label">Reconnaissances officielles</p>
+    <h2 class="section-title">Certifications</h2>
+    <div class="certs-grid">
+      <a href="certification-pix.pdf" target="_blank" class="cert-card cert-card-link">
+        <span class="cert-dl-hint"></span>
+        <div class="cert-icon">✅</div>
+        <div class="cert-info">
+          <div class="cert-name">PIX — Certification numérique</div>
+          <div class="cert-org">PIX · 2026 · Avancé 1</div>
+          <div class="cert-desc">Certification nationale des compétences numériques couvrant cinq domaines : gestion de l'information, communication, création de contenu, protection et sécurité, et résolution de problèmes techniques.</div>
+        </div>
+      </a>
+      <div class="cert-card">
+        <div class="cert-icon">🔒</div>
+        <div class="cert-info">
+          <div class="cert-name">MOOC RGPD — Protection des données</div>
+          <div class="cert-org">CNIL · 2025</div>
+          <div class="cert-desc">Formation en ligne délivrée par la CNIL portant sur les grands principes du RGPD, les droits des personnes, les obligations des responsables de traitement et les bonnes pratiques de développement respectueux de la vie privée.</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🛡️</div>
+        <div class="cert-info">
+          <div class="cert-name">MOOC SecNumAcadémie — Cybersécurité</div>
+          <div class="cert-org">ANSSI · 2025</div>
+          <div class="cert-desc">Formation officielle de l'ANSSI abordant les fondamentaux de la cybersécurité : gestion des risques, sécurité des réseaux, cryptographie et sensibilisation aux menaces informatiques.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VEILLE -->
+<section id="veille" class="section section-dark">
+  <div class="container">
+    <p class="section-label">Curiosité technologique</p>
+    <h2 class="section-title">Veille technologique</h2>
+
+    <div class="veille-intro-block">
+      <div class="veille-theme-badge">Nov. 2025 – Mai 2026</div>
+      <p class="veille-theme-title">Amélioration et réparation des capacités physiques du corps humain par les nouvelles technologies et l'IA.</p>
+      <p class="veille-theme-desc">Implants cérébraux, prothèses intelligentes, interfaces cerveau-machine, exosquelettes — le développement de l'informatique embarquée, de la robotique et de l'IA. L'objectif est de comprendre vers où la science et les nouvelles technologies se dirigent en matière de médecine du corps humain et comment repousser ses limites physiques.</p>
+      <div class="veille-sources">
+        <span class="source-tag">STAT News</span>
+        <span class="source-tag">Futura Sciences</span>
+        <span class="source-tag">Techniques de l'Ingénieur</span>
+        <span class="source-tag">ScienceDaily</span>
+        <span class="source-tag">UNIGE / EPFL</span>
+        <span class="source-tag">IEEE Spectrum</span>
+      </div>
+    </div>
+
+    <div class="veille-filters">
+      <button class="filter-btn active" data-filter="all">Tous</button>
+      <button class="filter-btn" data-filter="implants">Implants &amp; BCI</button>
+      <button class="filter-btn" data-filter="protheses">Prothèses</button>
+      <button class="filter-btn" data-filter="exo">Exosquelettes</button>
+      <button class="filter-btn" data-filter="ia">IA médicale</button>
+      <button class="filter-btn" data-filter="ethique">Éthique</button>
+    </div>
+
+    <div class="veille-articles" id="veilleArticles">
+
+      <div class="veille-article" data-category="exo">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Novembre 2025</span>
+            <span class="article-cat cat-exo">Exosquelettes</span>
+            <span class="article-title-short">German Bionic Exia : l'exosquelette industriel embarque l'IA</span>
+          </div>
+          <span class="article-source-short">Techniques de l'Ingénieur</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">German Bionic Exia : l'exosquelette industriel qui apprend avec l'IA en temps réel</div>
+          <p class="article-summary">Déployé dans plusieurs entrepôts français fin 2025, l'Exia de German Bionic est le premier exosquelette industriel à intégrer un module d'IA embarquée. Le système s'ajuste en temps réel au profil de mouvement de l'opérateur, soutient jusqu'à 38 kg, et collecte des données de santé pour détecter les signes de fatigue avant qu'ils ne deviennent problématiques.</p>
+          <div class="article-tags"><span class="tag">German Bionic</span><span class="tag">Exosquelette</span><span class="tag">IA embarquée</span><span class="tag">TMS</span></div>
+          <a href="https://www.techniques-ingenieur.fr/actualite/articles/les-exosquelettes-gagnent-du-terrain-dans-la-supply-chain-francaise-152749/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> L'Exia illustre le passage de l'exosquelette mécanique passif à l'exosquelette intelligent. L'enjeu informatique est double : traiter les données capteurs en temps réel (accélération, EMG, force) et faire tourner un modèle ML suffisamment léger pour du matériel embarqué. La collecte de données posture-santé soulève aussi des questions de confidentialité sur les données corporelles des salariés.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="ia">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Novembre 2025</span>
+            <span class="article-cat cat-ia">IA médicale</span>
+            <span class="article-title-short">NHS Edith : l'IA testée sur 700 000 mammographies au Royaume-Uni</span>
+          </div>
+          <span class="article-source-short">UNIGE / Nature</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">NHS Edith : le plus grand essai clinique d'IA pour le dépistage du cancer du sein</div>
+          <p class="article-summary">Le NHS britannique a lancé en 2025 l'essai "Edith", le plus grand jamais réalisé en IA médicale. Plusieurs algorithmes de détection sont testés simultanément sur les mammographies de près de 700 000 patientes, avec pour objectif de réduire les erreurs de diagnostic et de décharger les radiologues humains.</p>
+          <div class="article-tags"><span class="tag">NHS</span><span class="tag">IA médicale</span><span class="tag">Cancer du sein</span><span class="tag">Radiologie</span></div>
+          <a href="https://www.unige.ch/lejournal/recherche/printemps-2026/ia-medicale/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> La radiologie est le secteur médical où l'IA a les résultats les plus solides. L'essai Edith est rigoureux car il compare plusieurs systèmes en parallèle sur des données réelles massives — bien au-delà des benchmarks de labo. Son résultat va probablement influencer la politique de nombreux pays en matière d'IA de dépistage.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="implants">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Décembre 2025</span>
+            <span class="article-cat cat-implants">Implants &amp; BCI</span>
+            <span class="article-title-short">BISC (Columbia) : une puce cérébrale qui diffuse les pensées en temps réel</span>
+          </div>
+          <span class="article-source-short">ScienceDaily / Columbia</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">BISC : des chercheurs de Columbia dévoilent une puce cérébrale ultra-fine qui stream les pensées en temps réel</div>
+          <p class="article-summary">Des chercheurs de l'Université Columbia, en collaboration avec Stanford et l'Université de Pennsylvanie, ont présenté le BISC (Brain Interface Silicon Chip). Cette puce intègre des dizaines de milliers d'électrodes sur un seul chip et établit une liaison sans fil haut débit entre le cerveau et un ordinateur extérieur, avec des modèles d'IA embarqués pour décoder les signaux moteurs et perceptifs en temps réel.</p>
+          <div class="article-tags"><span class="tag">BISC</span><span class="tag">Columbia University</span><span class="tag">Neural implant</span><span class="tag">Edge AI</span></div>
+          <a href="https://www.sciencedaily.com/releases/2025/12/251209234139.htm" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> Le BISC représente une avancée architecturale : intégrer le décodage par IA directement sur le chip plutôt que de le déléguer à un ordinateur externe réduit la latence et améliore la vie privée. C'est de l'edge computing appliqué au cerveau humain — un défi fascinant pour un développeur de systèmes embarqués.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="protheses">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Décembre 2025</span>
+            <span class="article-cat cat-protheses">Prothèses</span>
+            <span class="article-title-short">Utah NeuroRobotics : une main bionique qui délègue la préhension à l'IA</span>
+          </div>
+          <span class="article-source-short">Futura Sciences</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">Une main bionique délègue la finesse du geste à l'IA — avancée décisive de l'Université de l'Utah</div>
+          <p class="article-summary">Des chercheurs du Utah NeuroRobotics Lab ont intégré un réseau neuronal à une prothèse commerciale contrôlée par EMG. Ce réseau gère la motricité fine (positionnement des doigts, force de préhension) de manière autonome, permettant à l'utilisateur de se concentrer sur l'intention globale. Problème résolu : près de 50 % des amputés abandonnaient leur prothèse à cause de la charge cognitive trop élevée.</p>
+          <div class="article-tags"><span class="tag">Utah NeuroRobotics</span><span class="tag">Prothèse</span><span class="tag">Réseau neuronal</span><span class="tag">EMG</span></div>
+          <a href="https://www.futura-sciences.com/tech/actualites/robotique-cette-main-bionique-delegue-finesse-geste-ia-change-vie-porteurs-avancee-decisive-128489/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> Le taux d'abandon de 50 % rappelle qu'une technologie non adoptée ne sert à rien. En déléguant la motricité fine à un réseau de neurones, on réduit la barrière cognitive. C'est le concept de "contrôle partagé" (shared control) entre humain et machine — une piste prometteuse bien au-delà des prothèses.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="implants">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Janvier 2026</span>
+            <span class="article-cat cat-implants">Implants &amp; BCI</span>
+            <span class="article-title-short">Neuralink : production industrielle et chirurgie automatisée en 2026</span>
+          </div>
+          <span class="article-source-short">Fierce Biotech</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">Neuralink lance la production industrielle de son implant N1 et vise une chirurgie entièrement automatisée</div>
+          <p class="article-summary">Elon Musk a annoncé que Neuralink démarrerait en 2026 une production à grande échelle de son implant N1, avec une procédure chirurgicale quasiment entièrement automatisée par robot. À cette date, douze patients atteints de paralysie sévère utilisent déjà l'implant — dont Noland Arbaugh, qui contrôle ordinateur, jeux vidéo et réseaux sociaux par la pensée depuis sa chambre.</p>
+          <div class="article-tags"><span class="tag">Neuralink</span><span class="tag">N1</span><span class="tag">Production de masse</span><span class="tag">Chirurgie robotisée</span></div>
+          <a href="https://www.fiercebiotech.com/medtech/elon-musks-neuralink-kickstart-high-volume-production-brain-computer-interface-devices" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> Passer à la production de masse est un cap symbolique : la technologie quitte le stade expérimental. L'automatisation chirurgicale par robot vise à standardiser les implantations. Du point de vue informatique, c'est l'intégration de vision par ordinateur, planification de trajectoire et contrôle temps réel dans une même boucle — un défi d'ingénierie logicielle complexe.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="implants">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Janvier 2026</span>
+            <span class="article-cat cat-implants">Implants &amp; BCI</span>
+            <span class="article-title-short">EEG + stimulateurs spinaux : un pont numérique pour les blessés médullaires</span>
+          </div>
+          <span class="article-source-short">ScienceDaily</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">Des chercheurs reroutent les signaux du cerveau vers des stimulateurs spinaux pour les blessés médullaires</div>
+          <p class="article-summary">Des chercheurs testent si des EEG non-invasifs peuvent capturer les signaux moteurs cérébraux de patients blessés médullaires, puis les retransmettre à des stimulateurs spinaux implantés. Le système crée un "pont numérique" contournant la lésion de la moelle épinière, restaurant partiellement le mouvement sans chirurgie cérébrale.</p>
+          <div class="article-tags"><span class="tag">Moelle épinière</span><span class="tag">EEG</span><span class="tag">BCI non-invasif</span><span class="tag">Stimulateur spinal</span></div>
+          <a href="https://www.sciencedaily.com/news/mind_brain/brain-computer_interfaces/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> Cette approche hybride (EEG non-invasif + stimulateur spinal) évite les risques chirurgicaux des implants cérébraux. Informatiquement, la difficulté est la faible résolution du signal EEG et la nécessité de filtrer en temps réel les artefacts musculaires — un problème classique de traitement du signal appliqué à un cas médical critique.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="implants">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Février 2026</span>
+            <span class="article-cat cat-implants">Implants &amp; BCI</span>
+            <span class="article-title-short">BCI 2026 : meilleurs signaux, santé mentale et concurrence chinoise</span>
+          </div>
+          <span class="article-source-short">STAT News</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">Les interfaces cerveau-machine en 2026 : meilleurs signaux, applications en santé mentale et montée de la Chine</div>
+          <p class="article-summary">STAT News identifie trois grandes tendances pour les BCI en 2026 : l'amélioration des méthodes de capture des signaux neuronaux, l'extension des applications aux troubles psychiatriques comme la dépression résistante, et la montée en puissance des acteurs chinois, désormais compétitifs face à Neuralink et Synchron.</p>
+          <div class="article-tags"><span class="tag">BCI</span><span class="tag">Santé mentale</span><span class="tag">Chine</span><span class="tag">Dépression</span></div>
+          <a href="https://www.statnews.com/2025/12/26/brain-computer-interface-technology-trends-2026/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> L'extension des BCI à la santé mentale est une rupture conceptuelle importante : on ne parle plus seulement de restaurer le mouvement, mais d'intervenir sur l'humeur et le comportement. Cela ouvre des questions éthiques profondes sur l'autonomie et le consentement. La concurrence chinoise aura aussi des implications géopolitiques sur les standards mondiaux de ces neurotechnologies.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="exo">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Février 2026</span>
+            <span class="article-cat cat-exo">Exosquelettes</span>
+            <span class="article-title-short">ReWalk 7 et Wandercraft Atalante X : nouvelle génération d'exosquelettes médicaux</span>
+          </div>
+          <span class="article-source-short">Presse spécialisée</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">ReWalk 7 et Wandercraft Atalante X : la génération 2026 des exosquelettes médicaux repousse les limites</div>
+          <p class="article-summary">Deux dispositifs marquent l'actualité début 2026 : Lifeward (ex-ReWalk) a lancé le ReWalk 7, et la startup française Wandercraft a obtenu la certification FDA pour son Atalante X — seul exosquelette au monde permettant une marche autonome mains libres pour paraplégiques, grâce à des algorithmes d'équilibre dynamique embarqués.</p>
+          <div class="article-tags"><span class="tag">ReWalk 7</span><span class="tag">Wandercraft</span><span class="tag">Paraplégie</span><span class="tag">FDA</span><span class="tag">France</span></div>
+          <a href="https://www.onoff.gr/blog/fr/robots/exosquelettes-2026-la-force-surhumaine-devient-realite/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> Wandercraft est un exemple de deep tech française à fort impact médical. Le défi technique central est le contrôle d'équilibre dynamique en temps réel : l'exosquelette calcule en permanence le centre de gravité et anticipe les chutes. C'est un problème de contrôle optimal sous contraintes temps réel — exactement le type de défi qui m'attire en informatique embarquée.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="ia">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Mars 2026</span>
+            <span class="article-cat cat-ia">IA médicale</span>
+            <span class="article-title-short">BiomedGPT : un modèle d'IA polyvalent pour toutes les tâches médicales</span>
+          </div>
+          <span class="article-source-short">Techniques de l'Ingénieur</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">BiomedGPT : vers un modèle d'IA généraliste capable d'interpréter images médicales et données cliniques</div>
+          <p class="article-summary">Des scientifiques américains ont développé BiomedGPT, un modèle d'IA biomédical polyvalent capable de traiter un large éventail de tâches en un seul système : interprétation d'images scanner, prédiction du comportement de molécules, synthèse de dossiers cliniques. Contrairement aux modèles spécialisés, il ne nécessite pas d'être ré-entraîné pour chaque pathologie.</p>
+          <div class="article-tags"><span class="tag">BiomedGPT</span><span class="tag">LLM médical</span><span class="tag">Imagerie médicale</span><span class="tag">Multimodal</span></div>
+          <a href="https://www.techniques-ingenieur.fr/actualite/articles/le-developpement-d-un-outil-d-ia-generaliste-pourrait-revolutionner-le-diagnostic-medical-145302/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> BiomedGPT suit la logique des grands modèles généralistes : un seul modèle polyvalent plutôt que des dizaines de pipelines spécialisés. L'enjeu pour son adoption en milieu hospitalier sera la certification réglementaire (marquage CE classe IIb) et la traçabilité des décisions — deux contraintes que tout développeur d'IA médicale devra maîtriser.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="implants">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Mars 2026</span>
+            <span class="article-cat cat-implants">Implants &amp; BCI</span>
+            <span class="article-title-short">Implant rétinien sans fil : redonner la vue aux patients atteints de DMLA</span>
+          </div>
+          <span class="article-source-short">ScienceDaily</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">Un implant rétinien sans fil redonne espoir aux patients atteints de DMLA avancée</div>
+          <p class="article-summary">Un petit implant sans fil a été développé pour les personnes aveugles suite à une dégénérescence maculaire liée à l'âge (DMLA). L'implant stimule directement les cellules nerveuses de la rétine restantes via des signaux électriques, contournant les photorécepteurs endommagés. Les premiers essais cliniques montrent une restauration partielle de la perception lumineuse.</p>
+          <div class="article-tags"><span class="tag">Implant rétinien</span><span class="tag">DMLA</span><span class="tag">Vision</span><span class="tag">Neuro-implant</span></div>
+          <a href="https://www.sciencedaily.com/news/mind_brain/brain-computer_interfaces/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> La restauration de la vue rejoint celle de l'ouïe (implant cochléaire) dans la famille des implants sensoriels. Le sans-fil élimine le risque d'infection lié aux câbles transcutanés. Le défi est de coder l'information visuelle en patterns de stimulation compréhensibles par le cerveau — un problème à la frontière du traitement du signal et des neurosciences.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="ia">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Avril 2026</span>
+            <span class="article-cat cat-ia">IA médicale</span>
+            <span class="article-title-short">1 450 dispositifs médicaux IA approuvés par la FDA — bilan et défis persistants</span>
+          </div>
+          <span class="article-source-short">UNIGE — Le Journal</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">L'IA médicale à l'épreuve du réel : 1 450 dispositifs approuvés par la FDA et des défis persistants</div>
+          <p class="article-summary">Un article de l'Université de Genève analyse l'état réel de l'IA médicale en 2026. Environ 1 450 dispositifs médicaux basés sur l'IA ont été approuvés par la FDA à mars 2026. Mais le principal facteur d'échec des projets IA hospitaliers n'est pas l'algorithme — c'est la mauvaise qualité des données cliniques en amont.</p>
+          <div class="article-tags"><span class="tag">FDA</span><span class="tag">Dispositifs médicaux IA</span><span class="tag">Qualité des données</span><span class="tag">Régulation</span></div>
+          <a href="https://www.unige.ch/lejournal/recherche/printemps-2026/ia-medicale/" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> 1 450 dispositifs approuvés par la FDA montre que l'IA médicale n'est plus une promesse — c'est une réalité clinique. Mais le constat que la qualité des données est le principal goulot d'étranglement est crucial : même le meilleur algorithme ne peut compenser des données mal structurées. Message important pour tout développeur travaillant dans le secteur de la santé.</div>
+        </div>
+      </div>
+
+      <div class="veille-article" data-category="ethique">
+        <div class="article-header" onclick="toggleArticle(this)">
+          <div class="article-left">
+            <span class="article-date">Mai 2026</span>
+            <span class="article-cat cat-ethique">Éthique</span>
+            <span class="article-title-short">ENS Paris : "Quelle médecine à l'ère de l'IA ?" — responsabilité et limites</span>
+          </div>
+          <span class="article-source-short">ENS PSL</span>
+          <span class="article-chevron">▾</span>
+        </div>
+        <div class="article-body">
+          <div class="article-title-full">"Quelle médecine à l'ère de l'IA ?" — l'ENS Paris ouvre le débat sur les frontières éthiques</div>
+          <p class="article-summary">L'École Normale Supérieure a organisé en mai 2026 un colloque réunissant médecins, juristes et informaticiens sur les transformations de la médecine par l'IA. Les débats ont porté sur la responsabilité légale des erreurs diagnostiques par IA, la transparence des algorithmes utilisés en clinique, et les risques d'une médecine à deux vitesses selon l'accès aux technologies augmentées.</p>
+          <div class="article-tags"><span class="tag">Éthique IA</span><span class="tag">Responsabilité légale</span><span class="tag">Explicabilité</span><span class="tag">Équité</span></div>
+          <a href="https://www.ens.psl.eu/agenda/quelle-medecine-l-ere-de-l-ia/2026-05-06t070000" target="_blank" class="article-link">🔗 Voir l'article source</a>
+          <div class="article-analysis"><strong>Mon analyse :</strong> La question de la responsabilité légale en cas d'erreur d'un algorithme médical est fondamentale. En droit français, la responsabilité incombe aujourd'hui au médecin qui a utilisé l'outil — mais est-ce juste si l'algorithme était défaillant ? En tant que futur développeur, je pourrais coder un outil utilisé en contexte médical : comprendre ces enjeux de responsabilité me semble indispensable.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="veille-bilan">
+      <h3>Bilan de veille · Novembre 2025 – Mai 2026</h3>
+      <p>Cette veille m'a permis de suivre un domaine en évolution très rapide, avec le développement de l'informatique embarquée, du machine learning et du droit numérique. En peu de temps, les BCI sont passés d'expérimentation à production industrielle, les prothèses intelligentes ont franchi de nouvelles barrières d'adoption, et l'IA médicale s'est imposée comme réalité clinique. Les questions éthiques restent en retard sur les avancées techniques — ce qui représente encore un vrai défi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TABLEAU E5/E6 -->
+<section id="synthese" class="section section-alt">
+  <div class="container">
+    <p class="section-label">Épreuve professionnelle</p>
+    <h2 class="section-title">Tableau de synthèse</h2>
+    <p class="synthese-intro">Récapitulatif des situations professionnelles significatives réalisées durant la formation. Le document complet est téléchargeable ci-dessous.</p>
+    <div class="synthese-file-block">
+      <div class="synthese-file-icon">🗂️</div>
+      <div class="synthese-file-info">
+        <div class="synthese-file-name">Tableau de synthèse</div>
+        <div class="synthese-file-sub">Compétences BTS SIO SLAM · Colin Robillard</div>
+      </div>
+      <a href="tableau-synthese.pdf" download="Tableau_synthese_Colin_Robillard.pdf" class="btn btn-primary synthese-dl-btn">Télécharger ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="section-label">Me joindre</p>
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <a href="mailto:colinrobillard0@gmail.com" class="contact-link">
+        <span class="contact-link-icon">✉️</span>
+        <div><div class="contact-link-label">Email</div><div class="contact-link-val">colinrobillard0@gmail.com</div></div>
+      </a>
+      <a href="tel:+33781932889" class="contact-link">
+        <span class="contact-link-icon">📞</span>
+        <div><div class="contact-link-label">Téléphone</div><div class="contact-link-val">+33 7 81 93 28 89</div></div>
+      </a>
+      <a href="https://github.com/corobil" class="contact-link">
+        <span class="contact-link-icon">🐙</span>
+        <div><div class="contact-link-label">GitHub</div><div class="contact-link-val">github.com/corobil</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2025 Colin Robillard</span>
+    <span>BTS SIO SLAM · StJoSup Le Havre</span>
+    <span>Portfolio</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

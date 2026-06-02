@@ -1,0 +1,55 @@
+====================================================
+  PORTFOLIO COLIN ROBILLARD — BTS SIO SLAM
+  Instructions d'installation
+====================================================
+
+STRUCTURE DU DOSSIER :
+  index.html                    → page principale
+  style.css                     → feuille de styles
+  script.js                     → JavaScript
+  cv.pdf                        → TON CV (à remplacer !)
+  tableau-synthese.pdf          → TABLEAU E5/E6 (à remplacer !)
+  certification-pix.pdf         → ta certif PIX (à remplacer !)
+  attestation-stage-2026.pdf    → attestation Caux Seine Agglo
+  attestation-stage-2025.pdf    → attestation Amicale Laïque
+  projet1.png                   → capture d'écran projet 1
+  projet2.png                   → capture d'écran projet 2
+  projet3.png                   → capture d'écran projet 3
+  LISEZ-MOI.txt                 → ce fichier
+
+----------------------------------------------------
+INSTALLATION SUR WAMP (localhost)
+----------------------------------------------------
+1. Copie tout ce dossier dans :
+   C:\wamp64\www\portfolio\
+
+2. Lance WAMP, ouvre ton navigateur :
+   http://localhost/portfolio/
+
+----------------------------------------------------
+FICHIERS À REMPLACER / AJOUTER
+----------------------------------------------------
+Renomme exactement tes fichiers comme ci-dessus
+et mets-les dans le même dossier que index.html.
+
+  cv.pdf                → ton CV exporté en PDF
+  tableau-synthese.pdf  → ton tableau E5/E6 scanné
+  certification-pix.pdf → ta certif PIX (PDF ou screenshot)
+  attestation-stage-2026.pdf → attestation Caux Seine Agglo
+  attestation-stage-2025.pdf → attestation Amicale Laïque
+  projet1/2/3.png       → captures d'écran de tes projets
+                          (PNG, JPG, formats libres)
+
+----------------------------------------------------
+CHOSES À COMPLÉTER DANS index.html (chercher avec Ctrl+F)
+----------------------------------------------------
+  [Nom du lycée]        → ton lycée à Montivilliers
+  [Ville] collège       → ta ville pour le collège
+  options bac, années   → tes vraies options et années
+  [Nom du projet 1/2/3] → tes vrais noms de projets
+  [Année] certifications → les années de tes certifs
+  [Score] PIX           → ton score PIX
+  github.com/[pseudo]   → ton pseudo GitHub
+  Description missions  → tes missions de stage
+
+====================================================
